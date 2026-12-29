@@ -181,8 +181,6 @@ main > .page-hero + .about-section { margin-top: 8px; }
 .practical-faq-item summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; border-radius: 3px; }
 .practical-faq-answer { padding: 0 0 23px; max-width: 72ch; }
 .practical-faq-answer p { font-size: .97rem; line-height: 1.85; }
-.practical-sources { margin-top: 21px; font-size: .83rem; line-height: 1.8; color: var(--muted); }
-.practical-sources a { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
 .consultation-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .consultation-option { min-width: 0; border: 1px solid #d2e2ed; border-radius: 8px; padding: 25px; background: #f1f7fb; }
 .consultation-option .eyebrow { font-size: .6rem; line-height: 1.8; letter-spacing: .1em; margin-bottom: 12px; color: #36769e; }
@@ -190,23 +188,14 @@ main > .page-hero + .about-section { margin-top: 8px; }
 .consultation-option p:not(.eyebrow) { font-size: .93rem; line-height: 1.85; }
 .consultation-option strong { color: var(--ink); font-weight: 550; }
 .consultation-option > a { display: inline-block; font-size: .9rem; margin-top: 19px; line-height: 1.6; }
-.consultation-table-wrap { margin-block: 23px; }
-.consultation-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .94rem; line-height: 1.75; }
-.consultation-table caption { text-align: left; font-size: .83rem; line-height: 1.7; color: var(--muted); margin-bottom: 13px; }
-.consultation-table th, .consultation-table td { text-align: left; vertical-align: top; border: 1px solid #d4e2eb; padding: 16px; overflow-wrap: anywhere; hyphens: auto; }
-.consultation-table th { font-weight: 550; }
-.consultation-table th:first-child { width: 48%; }
-.consultation-table thead th { background: #eaf3fa; color: var(--ink); }
-.consultation-table tbody th { color: var(--ink); background: #f8fbfd; }
-.consultation-table td { color: var(--muted); }
-.consultation-table td strong { color: var(--ink); font-weight: 550; }
-.service-sources h2 { font-size: 1.12rem; }
-.service-sources p { font-size: .85rem; line-height: 1.85; }
 @media (max-width: 1180px) { .consultation-options { grid-template-columns: 1fr; } }
 @media (max-width: 640px) {
   .service-hub-practical { padding-top: 35px; }
   .practical-faq-item summary { padding-block: 19px; font-size: .97rem; }
   .practical-faq-answer p { font-size: .94rem; }
   .consultation-option { padding: 23px; }
-  .consultation-table th, .consultation-table td { padding: 12px 10px; font-size: .9rem; }
 }
+
+/* Clear admission information with start dates agreed individually. */
+.service-availability{display:grid;grid-template-columns:9px minmax(0,1fr) auto;align-items:center;gap:19px;padding:22px 24px;margin-bottom:25px;border:1px solid #c9deed;border-radius:8px;background:#eef6fb}.availability-marker{width:9px;height:9px;border-radius:50%;background:var(--primary);align-self:start;margin-top:7px}.service-availability strong{display:block;font-size:1rem;font-weight:550;line-height:1.55}.service-availability p{font-size:.91rem;line-height:1.8;color:var(--muted);margin-top:5px}.service-availability>a{font-size:.84rem;white-space:nowrap}.service-sidebar p.sidebar-availability{padding:12px 14px;margin:0 0 20px;border:1px solid #c9deed;border-radius:6px;background:#fff;color:#245f86;font-size:.9rem;line-height:1.7}.service-sidebar p.sidebar-availability strong{font-weight:550}.contact-copy>p.contact-availability{font-size:.93rem;line-height:1.8;color:#245f86;font-weight:500;margin-top:19px}.career-copy>p.career-growth{font-size:.88rem;line-height:1.8;color:#d6e5ef;margin-top:-10px;margin-bottom:25px}
+@media(max-width:760px){.service-availability{grid-template-columns:9px minmax(0,1fr);gap:13px 17px;padding:21px}.service-availability>a{grid-column:2;justify-self:start}}
