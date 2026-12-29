@@ -38,6 +38,18 @@
         "addressLocality": "München",
         "addressCountry": "DE"
       },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "16:30"
+      },
       "areaServed": "München und Umgebung",
       "logo": {
         "@id": "https://www.lumitalis-pflegedienst.de/#logo"
@@ -59,9 +71,14 @@
     {
       "@type": "ContactPoint",
       "@id": "https://www.lumitalis-pflegedienst.de/#pflegekontakt",
-      "telephone": "+498952071410",
+      "telephone": [
+        "+498952071410",
+        "+4917630406687",
+        "+4915736728425",
+        "+491749193361"
+      ],
       "email": "info.lumitalispflegedienst@gmail.com",
-      "contactType": "Pflegeanfragen und Beratung",
+      "contactType": "Pflegeanfragen und Beratung (24h)",
       "availableLanguage": "de",
       "areaServed": "München und Umgebung"
     },
@@ -146,7 +163,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../styles.css">
   <link rel="stylesheet" href="../../seo.css">
-  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../assets/favicon.svg?v=logo" type="image/svg+xml">
   <script src="../../script.js" defer></script>
   <meta name="robots" content="noindex">
 </head>
@@ -179,7 +196,7 @@
 <div class="container page-hero"><p class="eyebrow">LUMITALIS · PFLEGE MIT HERZ</p><h1>Intensivpflege &amp; Heimbeatmung für <em>München und Umgebung.</em></h1><p class="page-lead">Rund-um-die-Uhr-Versorgung durch qualifizierte Fachkräfte.</p></div><div class="container service-layout"><div class="service-copy"><section class="content-section" aria-labelledby="intensivversorgung"><h2 id="intensivversorgung">Pflege mit besonderer Aufmerksamkeit</h2><p>Lumitalis bietet außerklinische Intensivpflege und Heimbeatmung für beatmete und nicht beatmete Patientinnen und Patienten. Wir verbinden pflegerisches Fachwissen mit persönlicher Zuwendung und einem respektvollen Umgang.</p><p>Auch bei einem hohen Unterstützungsbedarf stehen der Mensch, seine Wünsche und seine Lebensgeschichte im Mittelpunkt.</p></section>
 <section class="content-section" aria-labelledby="versorgungsorte"><h2 id="versorgungsorte">Versorgung zu Hause oder in Intensiv-WGs</h2><p>Unser Leistungsangebot umfasst Betreuung in der eigenen Häuslichkeit sowie in Intensiv-Wohngemeinschaften. Sprechen Sie mit uns über die benötigte Unterstützung und Ihre individuelle Situation.</p><ul class="content-list"><li>Außerklinische Pflege beatmeter Patientinnen und Patienten</li><li>Intensivpflegerische Versorgung ohne Beatmung</li><li>Betreuung in der Häuslichkeit oder in Intensiv-Wohngemeinschaften</li></ul></section>
 <section class="content-section" aria-labelledby="zusammenarbeit"><h2 id="zusammenarbeit">Zusammenarbeit mit Ärzten und Kliniken</h2><p>Eine enge Zusammenarbeit mit Ärzten und Kliniken gehört zu unserem Ansatz. Unser qualifiziertes Pflegeteam begleitet die Versorgung mit Fachwissen, Empathie und Verantwortungsbewusstsein.</p></section>
-<section class="content-section" aria-labelledby="angehoerige"><h2 id="angehoerige">Ein Ansprechpartner für Ihre Fragen</h2><p>Sie suchen Unterstützung für sich selbst oder einen Angehörigen? In einem persönlichen Gespräch können Sie uns Ihren Bedarf schildern. Gemeinsam besprechen wir die Möglichkeiten unseres Leistungsangebots.</p></section></div><aside class="service-sidebar" aria-labelledby="sidebar-title"><p class="eyebrow">PERSÖNLICH FÜR SIE DA</p><h2 id="sidebar-title">Sprechen wir über<br>Ihre Unterstützung.</h2><p>Schildern Sie uns Ihr Anliegen. Wir beraten Sie persönlich und nehmen uns Zeit für Ihre Fragen.</p><a class="button" href="tel:+498952071410"><svg class="icon"><use href="#i-phone"/></svg>089 52071410</a><a class="sidebar-email" href="mailto:info.lumitalispflegedienst@gmail.com">info.lumitalispflegedienst@gmail.com</a><address>Kürnbergstraße 20<br>81369 München</address><a class="text-link" href="../../kontakt/">Alle Kontaktmöglichkeiten</a></aside></div><section class="related-services container" aria-labelledby="related-title"><p class="eyebrow">WEITERE UNTERSTÜTZUNG</p><h2 id="related-title">Unsere Pflegeleistungen kennenlernen</h2><div class="related-grid"><a href="../../leistungen/ambulante-pflege/"><strong>Ambulante Pflege</strong><span>Informationen zur Leistung</span></a><a href="../../leistungen/pflegeberatung/"><strong>Pflegeberatung</strong><span>Informationen zur Leistung</span></a><a href="../../leistungen/alltagsbegleitung/"><strong>Betreuung &amp; Alltagsbegleitung</strong><span>Informationen zur Leistung</span></a><a href="../../leistungen/hauswirtschaftliche-hilfe/"><strong>Hauswirtschaftliche Hilfe</strong><span>Informationen zur Leistung</span></a></div></section>
+<section class="content-section" aria-labelledby="angehoerige"><h2 id="angehoerige">Ein Ansprechpartner für Ihre Fragen</h2><p>Sie suchen Unterstützung für sich selbst oder einen Angehörigen? In einem persönlichen Gespräch können Sie uns Ihren Bedarf schildern. Gemeinsam besprechen wir die Möglichkeiten unseres Leistungsangebots.</p></section></div><aside class="service-sidebar" aria-labelledby="sidebar-title"><p class="eyebrow">PERSÖNLICH FÜR SIE DA</p><h2 id="sidebar-title">Sprechen wir über<br>Ihre Unterstützung.</h2><p>Schildern Sie uns Ihr Anliegen. Wir beraten Sie persönlich und nehmen uns Zeit für Ihre Fragen.</p><a class="button" href="tel:+498952071410"><svg class="icon"><use href="#i-phone"/></svg>089 52071410</a><a class="sidebar-email" href="mailto:info.lumitalispflegedienst@gmail.com">info.lumitalispflegedienst@gmail.com</a><address>Büro<br>Kürnbergstraße 20<br>81369 München</address><a class="text-link" href="../../kontakt/">Alle Kontaktmöglichkeiten</a></aside></div><section class="related-services container" aria-labelledby="related-title"><p class="eyebrow">WEITERE UNTERSTÜTZUNG</p><h2 id="related-title">Unsere Pflegeleistungen kennenlernen</h2><div class="related-grid"><a href="../../leistungen/ambulante-pflege/"><strong>Ambulante Pflege</strong><span>Informationen zur Leistung</span></a><a href="../../leistungen/pflegeberatung/"><strong>Pflegeberatung</strong><span>Informationen zur Leistung</span></a><a href="../../leistungen/alltagsbegleitung/"><strong>Betreuung &amp; Alltagsbegleitung</strong><span>Informationen zur Leistung</span></a><a href="../../leistungen/hauswirtschaftliche-hilfe/"><strong>Hauswirtschaftliche Hilfe</strong><span>Informationen zur Leistung</span></a></div></section>
 </main>
 <footer class="footer"><div class="container footer-top"><a class="brand brand-footer" href="../../" aria-label="Lumitalis – zur Startseite"><img class="brand-logo" src="../../assets/lumitalis-logo.png" alt="Lumitalis" width="2172" height="724" decoding="async"></a><p>Individuelle Pflege.<br>Mitten im Leben. Mit ganzem Herzen.</p><nav aria-label="Navigation im Fußbereich"><a href="../../leistungen/">Leistungen</a><a href="../../ueber-uns/">Über uns</a><a href="../../#karriere">Karriere</a><a href="../../kontakt/">Kontakt</a></nav></div><!-- FOOTER:SEO --><div class="container footer-business-info"><p>Kürnbergstraße 20 · 81369 München · <a href="tel:+498952071410">089 52071410</a></p><nav aria-label="Pflegeleistungen"><a href="../../leistungen/ambulante-pflege/">Ambulante Pflege</a><a href="../../leistungen/intensivpflege-heimbeatmung/">Intensivpflege &amp; Heimbeatmung</a><a href="../../leistungen/pflegeberatung/">Pflegeberatung</a><a href="../../leistungen/alltagsbegleitung/">Betreuung &amp; Alltagsbegleitung</a><a href="../../leistungen/hauswirtschaftliche-hilfe/">Hauswirtschaftliche Hilfe</a></nav></div><div class="container footer-bottom"><p>© <span id="year">2026</span> Lumitalis Ambulanter und Intensivpflegedienst GmbH</p><div><a href="../../impressum/">Impressum</a><a href="#start">Zurück nach oben</a></div></div></footer>
 </body>

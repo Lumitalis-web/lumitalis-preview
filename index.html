@@ -38,6 +38,18 @@
         "addressLocality": "München",
         "addressCountry": "DE"
       },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "16:30"
+      },
       "areaServed": "München und Umgebung",
       "logo": {
         "@id": "https://www.lumitalis-pflegedienst.de/#logo"
@@ -130,9 +142,14 @@
     {
       "@type": "ContactPoint",
       "@id": "https://www.lumitalis-pflegedienst.de/#pflegekontakt",
-      "telephone": "+498952071410",
+      "telephone": [
+        "+498952071410",
+        "+4917630406687",
+        "+4915736728425",
+        "+491749193361"
+      ],
       "email": "info.lumitalispflegedienst@gmail.com",
-      "contactType": "Pflegeanfragen und Beratung",
+      "contactType": "Pflegeanfragen und Beratung (24h)",
       "availableLanguage": "de",
       "areaServed": "München und Umgebung"
     },
@@ -172,7 +189,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="seo.css">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg?v=logo" type="image/svg+xml">
   <script src="script.js" defer></script>
   <meta name="robots" content="noindex">
 </head>
@@ -262,7 +279,7 @@
 
     <section class="career-section container" id="karriere" aria-labelledby="career-title"><div class="career-banner"><div class="career-copy"><p class="eyebrow">GEMEINSAM MEHR BEWEGEN</p><h2 id="career-title">Ein Beruf mit Herz.<br>Ein Team <em>für Sie.</em></h2><p>Zur Verstärkung unseres Teams suchen wir ab sofort engagierte und zuverlässige <strong>Pflegehilfskräfte / Pflegehelfer (m/w/d)</strong>.</p><button class="button button-light" data-open-job>Stellenangebot ansehen <svg class="icon"><use href="#i-bag"/></svg></button></div><div class="career-art" aria-hidden="true"><svg viewBox="0 0 300 300"><path d="M150 150C-20-20 320-20 150 150C320-20 320 320 150 150C320 320-20 320 150 150C-20 320-20-20 150 150Z"/></svg><span>Mit Herz.<br>Mit Ihnen.</span></div></div></section>
 
-    <section class="section container contact" id="kontakt" aria-labelledby="contact-title"><div class="contact-copy"><p class="eyebrow">Anruf &amp; kostenlose Beratung</p><h2 id="contact-title">Ein Gespräch.<br>Ein gutes <em>Gefühl.</em></h2><p>Ob für Sie selbst oder einen Menschen, der Ihnen am Herzen liegt: Sprechen Sie mit uns. Wir unterstützen Sie in München und Umgebung und beraten Sie kostenlos und persönlich.</p><a class="contact-phone" href="tel:+498952071410">089 52071410</a><span class="contact-hours"><svg class="icon"><use href="#i-clock"/></svg> Kontaktieren Sie uns jederzeit - Rund um die Uhr !</span></div><div class="contact-panel"><a class="contact-item" href="mailto:info.lumitalispflegedienst@gmail.com"><span class="contact-icon"><svg class="icon"><use href="#i-mail"/></svg></span><span><small>SCHREIBEN SIE UNS</small><strong>info.lumitalispflegedienst@gmail.com</strong></span></a><div class="contact-item"><span class="contact-icon"><svg class="icon"><use href="#i-pin"/></svg></span><span><small>HIER FINDEN SIE UNS</small><strong>Kürnbergstraße 20<br>81369 München</strong><a class="text-link map-link" href="https://www.google.com/maps/search/?api=1&query=K%C3%BCrnbergstra%C3%9Fe+20+81369+M%C3%BCnchen" target="_blank" rel="noopener noreferrer">Route planen <span class="sr-only">(öffnet in einem neuen Tab)</span></a></span></div><div class="contact-item fax-item"><span class="contact-icon"><svg class="icon"><use href="#i-phone"/></svg></span><span><small>TELEFAX</small><strong>089 55911239</strong></span></div><div class="contact-panel-bottom"><svg class="icon"><use href="#i-leaf"/></svg><span>Pflege beginnt mit Vertrauen.<br>Wir freuen uns, Sie kennenzulernen.</span></div></div></section>
+    <section class="section container contact" id="kontakt" aria-labelledby="contact-title"><div class="contact-copy"><p class="eyebrow">Anruf &amp; kostenlose Beratung</p><h2 id="contact-title">Ein Gespräch.<br>Ein gutes <em>Gefühl.</em></h2><p>Ob für Sie selbst oder einen Menschen, der Ihnen am Herzen liegt: Sprechen Sie mit uns. Wir unterstützen Sie in München und Umgebung und beraten Sie kostenlos und persönlich.</p><a class="contact-phone" href="tel:+498952071410">089 52071410</a><span class="contact-hours"><svg class="icon"><use href="#i-clock"/></svg> Kontaktieren Sie uns jederzeit - Rund um die Uhr !</span></div><div class="contact-panel"><a class="contact-item" href="mailto:info.lumitalispflegedienst@gmail.com"><span class="contact-icon"><svg class="icon"><use href="#i-mail"/></svg></span><span><small>SCHREIBEN SIE UNS</small><strong>info.lumitalispflegedienst@gmail.com</strong></span></a><div class="contact-item"><span class="contact-icon"><svg class="icon"><use href="#i-pin"/></svg></span><span><small>BÜRO · HIER FINDEN SIE UNS</small><strong>Kürnbergstraße 20<br>81369 München</strong><a class="text-link map-link" href="https://www.google.com/maps/search/?api=1&query=K%C3%BCrnbergstra%C3%9Fe+20+81369+M%C3%BCnchen" target="_blank" rel="noopener noreferrer">Route planen <span class="sr-only">(öffnet in einem neuen Tab)</span></a></span></div><div class="contact-item"><span class="contact-icon"><svg class="icon"><use href="#i-phone"/></svg></span><span><small>WEITERE RUFNUMMERN · 24H</small><strong><a href="tel:+4917630406687">0176 30406687</a><br><a href="tel:+4915736728425">01573 6728425</a><br><a href="tel:+491749193361">0174 9193361</a></strong></span></div><div class="contact-item"><span class="contact-icon"><svg class="icon"><use href="#i-clock"/></svg></span><span><small>ÖFFNUNGSZEITEN · BÜRO</small><strong>Mo–Fr: 08:00–16:30 Uhr<br>Sa und So: geschlossen</strong></span></div><div class="contact-item fax-item"><span class="contact-icon"><svg class="icon"><use href="#i-phone"/></svg></span><span><small>TELEFAX</small><strong>089 55911239</strong></span></div><div class="contact-panel-bottom"><svg class="icon"><use href="#i-leaf"/></svg><span>Pflege beginnt mit Vertrauen.<br>Wir freuen uns, Sie kennenzulernen.</span></div></div></section>
   </main>
 
   <footer class="footer"><div class="container footer-top"><a class="brand brand-footer" href="#start" aria-label="Lumitalis – zur Startseite"><img class="brand-logo" src="assets/lumitalis-logo.png" alt="Lumitalis" width="2172" height="724" decoding="async"></a><p>Individuelle Pflege.<br>Mitten im Leben. Mit ganzem Herzen.</p><nav aria-label="Navigation im Fußbereich"><a href="leistungen/">Leistungen</a><a href="ueber-uns/">Über uns</a><a href="#karriere">Karriere</a><a href="kontakt/">Kontakt</a></nav></div><!-- FOOTER:SEO --><div class="container footer-business-info"><p>Kürnbergstraße 20 · 81369 München · <a href="tel:+498952071410">089 52071410</a></p><nav aria-label="Pflegeleistungen"><a href="leistungen/ambulante-pflege/">Ambulante Pflege</a><a href="leistungen/intensivpflege-heimbeatmung/">Intensivpflege &amp; Heimbeatmung</a><a href="leistungen/pflegeberatung/">Pflegeberatung</a><a href="leistungen/alltagsbegleitung/">Betreuung &amp; Alltagsbegleitung</a><a href="leistungen/hauswirtschaftliche-hilfe/">Hauswirtschaftliche Hilfe</a></nav></div><div class="container footer-bottom"><p>© <span id="year">2026</span> Lumitalis Ambulanter und Intensivpflegedienst GmbH</p><div><a href="impressum/">Impressum</a><a href="#start">Zurück nach oben</a></div></div></footer>

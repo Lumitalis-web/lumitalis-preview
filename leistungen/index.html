@@ -38,6 +38,18 @@
         "addressLocality": "München",
         "addressCountry": "DE"
       },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "16:30"
+      },
       "areaServed": "München und Umgebung",
       "logo": {
         "@id": "https://www.lumitalis-pflegedienst.de/#logo"
@@ -130,9 +142,14 @@
     {
       "@type": "ContactPoint",
       "@id": "https://www.lumitalis-pflegedienst.de/#pflegekontakt",
-      "telephone": "+498952071410",
+      "telephone": [
+        "+498952071410",
+        "+4917630406687",
+        "+4915736728425",
+        "+491749193361"
+      ],
       "email": "info.lumitalispflegedienst@gmail.com",
-      "contactType": "Pflegeanfragen und Beratung",
+      "contactType": "Pflegeanfragen und Beratung (24h)",
       "availableLanguage": "de",
       "areaServed": "München und Umgebung"
     },
@@ -246,7 +263,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../seo.css">
-  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/favicon.svg?v=logo" type="image/svg+xml">
   <script src="../script.js" defer></script>
   <meta name="robots" content="noindex">
 </head>
