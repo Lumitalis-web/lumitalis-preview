@@ -35,4 +35,6 @@ The homepage photograph is an original AI-generated care-at-home illustration,
 included locally as responsive WebP files. The people are not presented as actual
 Lumitalis staff or patients. Other photos and Google Fonts use the design's
 existing external providers. The logo, CSS and JavaScript are included locally.
-No forms, visitor analytics, passwords or payment collection are implemented.
+The callback form prepares a mailto draft with contact details only. Visitors send
+it from their own email app; the website does not submit form data to a server.
+No medical-detail fields, uploads, visitor analytics or payment collection are used.
