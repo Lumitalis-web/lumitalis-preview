@@ -31,6 +31,8 @@ business hosting before launch:
 https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
 The same static files can be deployed to another host without changing the site.
 
-Photos and Google Fonts use the design's existing external providers. The logo,
-CSS and JavaScript are included locally. No forms, visitor analytics, passwords
-or payment collection are implemented.
+The homepage photograph is an original AI-generated care-at-home illustration,
+included locally as responsive WebP files. The people are not presented as actual
+Lumitalis staff or patients. Other photos and Google Fonts use the design's
+existing external providers. The logo, CSS and JavaScript are included locally.
+No forms, visitor analytics, passwords or payment collection are implemented.
