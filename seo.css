@@ -1,4 +1,18 @@
 /* Shared presentation for the additional search-friendly content pages. */
+.footer-bottom > div { flex-wrap: wrap; align-items: center; }
+.footer-bottom > div > a { display: inline-flex; align-items: center; min-height: 44px; }
+.job-copy { overflow-wrap: anywhere; }
+.job-copy h2 { font-size: 1.65rem; line-height: 1.4; margin-block: 34px 15px; }
+.job-copy p, .job-copy li { font-size: 1.125rem; line-height: 1.8; color: var(--muted); }
+.job-copy p + p { margin-top: 16px; }
+.job-copy ul { padding-left: 24px; }
+.job-copy li + li { margin-top: 10px; }
+.job-copy a:not(.button), .callback-privacy a { text-decoration: underline; text-underline-offset: 4px; }
+.job-copy a:not(.button) { color: var(--primary); }
+.job-facts { padding: 22px 24px; border: 1px solid var(--line); border-radius: 8px; background: var(--light); margin-bottom: 30px; }
+.job-apply { padding-top: 8px; }
+.privacy-copy { overflow-wrap: anywhere; }
+.privacy-copy section + section { margin-top: 32px; }
 .hero .eyebrow { white-space: normal; }
 .short-rule { flex-shrink: 0; }
 .topbar-inner { column-gap: 16px; }

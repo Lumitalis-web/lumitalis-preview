@@ -1,0 +1,4 @@
+/* Local copies of DM Sans and DM Serif Display. SIL Open Font License: assets/fonts/. */
+@font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 100 1000; font-display: swap; src: url('assets/fonts/dm-sans-variable.ttf') format('truetype'); }
+@font-face { font-family: 'DM Serif Display'; font-style: normal; font-weight: 400; font-display: swap; src: url('assets/fonts/dm-serif-display-regular.ttf') format('truetype'); }
+@font-face { font-family: 'DM Serif Display'; font-style: italic; font-weight: 400; font-display: swap; src: url('assets/fonts/dm-serif-display-italic.ttf') format('truetype'); }

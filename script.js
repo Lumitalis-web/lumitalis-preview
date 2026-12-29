@@ -27,14 +27,6 @@ document.addEventListener('keydown', event => { if (event.key === 'Escape') clos
 document.addEventListener('click', event => { if (!event.target.closest('.nav-inner')) closeMenu(); });
 window.matchMedia('(min-width: 961px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
 
-const jobDialog = document.querySelector('#job-dialog');
-document.querySelector('[data-open-job]')?.addEventListener('click', () => jobDialog.showModal());
-document.querySelector('.close-dialog')?.addEventListener('click', () => jobDialog.close());
-jobDialog?.addEventListener('click', event => { if (event.target === jobDialog) {
-  const rect = jobDialog.getBoundingClientRect();
-  if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) jobDialog.close();
-}});
-jobDialog?.addEventListener('close', () => { document.querySelector('[data-open-job]')?.focus(); });
 const year = document.querySelector('#year');
 if (year) year.textContent = new Date().getFullYear();
 

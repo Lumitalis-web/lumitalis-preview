@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://lumitalis-web.github.io/lumitalis-preview/sitemap.xml
