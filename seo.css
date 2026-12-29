@@ -166,3 +166,47 @@ main > .page-hero + .about-section { margin-top: 8px; }
   .service-hub-advice { padding-block: 35px 55px; }
   .footer-business-info nav { display: grid; grid-template-columns: 1fr; gap: 12px; }
 }
+
+/* Practical planning guidance and the statutory care consultation. */
+.service-hub-practical { max-width: 900px; padding-top: 52px; }
+.practical-steps { list-style: decimal; padding-left: 1.4rem; }
+.practical-steps li::marker { color: var(--primary); font-weight: 600; }
+.practical-steps strong { color: var(--ink); font-weight: 550; }
+.practical-faq-item { border-bottom: 1px solid var(--line); }
+.practical-faq-item:first-of-type { border-top: 1px solid var(--line); }
+.practical-faq-item summary { position: relative; padding: 21px 30px 21px 0; cursor: pointer; list-style: none; font-size: 1rem; line-height: 1.6; font-weight: 550; color: var(--ink); }
+.practical-faq-item summary::-webkit-details-marker { display: none; }
+.practical-faq-item summary::after { content: ''; position: absolute; right: 5px; top: 50%; width: 7px; height: 7px; border-right: 1.5px solid var(--primary); border-bottom: 1.5px solid var(--primary); transform: translateY(-65%) rotate(45deg); }
+.practical-faq-item[open] summary::after { transform: translateY(-15%) rotate(225deg); }
+.practical-faq-item summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; border-radius: 3px; }
+.practical-faq-answer { padding: 0 0 23px; max-width: 72ch; }
+.practical-faq-answer p { font-size: .97rem; line-height: 1.85; }
+.practical-sources { margin-top: 21px; font-size: .83rem; line-height: 1.8; color: var(--muted); }
+.practical-sources a { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
+.consultation-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.consultation-option { min-width: 0; border: 1px solid #d2e2ed; border-radius: 8px; padding: 25px; background: #f1f7fb; }
+.consultation-option .eyebrow { font-size: .6rem; line-height: 1.8; letter-spacing: .1em; margin-bottom: 12px; color: #36769e; }
+.consultation-option h3 { font-size: 1.2rem; line-height: 1.5; margin-bottom: 13px; letter-spacing: -.02em; }
+.consultation-option p:not(.eyebrow) { font-size: .93rem; line-height: 1.85; }
+.consultation-option strong { color: var(--ink); font-weight: 550; }
+.consultation-option > a { display: inline-block; font-size: .9rem; margin-top: 19px; line-height: 1.6; }
+.consultation-table-wrap { margin-block: 23px; }
+.consultation-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .94rem; line-height: 1.75; }
+.consultation-table caption { text-align: left; font-size: .83rem; line-height: 1.7; color: var(--muted); margin-bottom: 13px; }
+.consultation-table th, .consultation-table td { text-align: left; vertical-align: top; border: 1px solid #d4e2eb; padding: 16px; overflow-wrap: anywhere; hyphens: auto; }
+.consultation-table th { font-weight: 550; }
+.consultation-table th:first-child { width: 48%; }
+.consultation-table thead th { background: #eaf3fa; color: var(--ink); }
+.consultation-table tbody th { color: var(--ink); background: #f8fbfd; }
+.consultation-table td { color: var(--muted); }
+.consultation-table td strong { color: var(--ink); font-weight: 550; }
+.service-sources h2 { font-size: 1.12rem; }
+.service-sources p { font-size: .85rem; line-height: 1.85; }
+@media (max-width: 1180px) { .consultation-options { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .service-hub-practical { padding-top: 35px; }
+  .practical-faq-item summary { padding-block: 19px; font-size: .97rem; }
+  .practical-faq-answer p { font-size: .94rem; }
+  .consultation-option { padding: 23px; }
+  .consultation-table th, .consultation-table td { padding: 12px 10px; font-size: .9rem; }
+}
