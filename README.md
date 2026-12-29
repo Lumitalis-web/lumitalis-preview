@@ -4,7 +4,7 @@ Temporary review version of the Lumitalis website redesign. This repository
 contains static HTML, CSS, JavaScript and the logo. It is not the official
 production website and does not change the business domain or its DNS.
 
-Intended project preview: https://anneer.github.io/lumitalis-preview/
+Project preview: http://dienstflow.de/lumitalis-preview/
 
 Every HTML page includes `noindex`. The preview is publicly accessible;
 this metadata does not provide password protection. No custom domain is set.
