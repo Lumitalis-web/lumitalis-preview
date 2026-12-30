@@ -37,5 +37,8 @@ locally. Font licenses are included in assets/fonts/.
 The callback form prepares a mailto draft with contact details only. Visitors send
 it from their own email app; the website does not submit form data to a server.
 No medical-detail fields, uploads, visitor analytics or payment collection are used.
+The Einsatzgebiet page distinguishes ambulante Pflege throughout Munich from
+intensive care and home ventilation within up to 200 km of Munich. The homepage,
+service FAQs and service schema use these confirmed areas.
 The privacy page explains GitHub hosting and Gmail processing. The vacancy has
 its own URL and JobPosting data; update or remove it when hiring changes.

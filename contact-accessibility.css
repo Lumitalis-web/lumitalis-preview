@@ -102,6 +102,6 @@ body { font-size:18px; line-height:1.75; }
 .service-card h3 { font-size:1.35rem; line-height:1.4; }
 .callback-body>#callback-help,.callback-privacy { font-size:1.125rem; line-height:1.75; }
 .footer-top nav a,.footer-business-info nav a { display:inline-flex; align-items:center; min-height:44px; padding-block:6px; }
-@media(max-width:960px) { #navigation>a { font-size:1.125rem; } }
+@media(max-width:1080px) { #navigation>a { font-size:1.125rem; } }
 
 .sidebar-callback { display:inline-flex; align-items:center; min-height:48px; margin-top:14px; font-size:1rem; line-height:1.7; color:var(--primary); text-decoration:underline; text-underline-offset:4px; }

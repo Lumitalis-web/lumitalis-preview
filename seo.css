@@ -1,4 +1,40 @@
 /* Shared presentation for the additional search-friendly content pages. */
+.service-area-section { padding-block: 65px 75px; border-top: 1px solid var(--line); }
+.service-area-heading { display:grid; grid-template-columns:1.2fr 1fr; align-items:end; gap:60px; margin-bottom:32px; }
+.service-area-heading h2 { font-size:clamp(2rem,3.8vw,3rem); line-height:1.25; margin-top:14px; letter-spacing:-.03em; }
+.service-area-heading > p { font-size:1.125rem; line-height:1.8; color:var(--muted); }
+.service-area-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.service-area-card { display:flex; flex-direction:column; align-items:flex-start; min-width:0; padding:32px; border:1px solid #c9deed; border-radius:10px; background:#fff; }
+.service-area-intensive { background:var(--light); }
+.service-area-marker { display:inline-flex; align-items:center; gap:9px; color:var(--primary); font-size:1rem; line-height:1.6; font-weight:600; }
+.service-area-marker .icon { flex-shrink:0; width:21px; height:21px; }
+.service-area-card h3 { font-size:1.65rem; line-height:1.4; margin-block:20px 16px; }
+.service-area-card p { color:var(--muted); font-size:1.125rem; line-height:1.8; margin-bottom:24px; }
+.service-area-card .text-link { margin-top:auto; font-size:1rem; min-height:48px; }
+.service-area-more { margin-top:28px; min-height:48px; font-size:1rem; }
+.service-area-page { padding-bottom:75px; }
+.service-area-contact { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); align-items:center; gap:65px; padding-block:50px; margin-top:45px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.service-area-contact h2 { font-size:clamp(1.7rem,3vw,2.2rem); line-height:1.35; margin-block:14px 22px; }
+.service-area-contact p:not(.eyebrow) { font-size:1.125rem; line-height:1.8; color:var(--muted); margin-top:16px; }
+.service-area-contact-actions { min-width:0; }
+.service-area-contact-actions .button { width:100%; }
+.service-area-contact-actions .text-link { margin-top:18px; min-height:48px; }
+.service-area-location { max-width:750px; padding-top:40px; }
+.service-area-location .text-link { margin-top:20px; min-height:48px; }
+.service-hub-area { font-size:1.125rem; color:var(--muted); margin-bottom:30px; line-height:1.8; }
+.service-hub-area a { color:var(--primary); text-decoration:underline; text-underline-offset:4px; }
+@media(max-width:900px) {
+  .service-area-heading { grid-template-columns:1fr; gap:22px; }
+  .service-area-contact { gap:35px; }
+}
+@media(max-width:700px) {
+  .service-area-section { padding-block:45px 55px; }
+  .service-area-grid, .service-area-contact { grid-template-columns:1fr; }
+  .service-area-card { padding:25px; }
+  .service-area-contact { padding-block:35px; margin-top:35px; gap:25px; }
+  .service-area-page { padding-bottom:55px; }
+  .service-area-contact-actions .button { width:auto; }
+}
 .footer-bottom > div { flex-wrap: wrap; align-items: center; }
 .footer-bottom > div > a { display: inline-flex; align-items: center; min-height: 44px; }
 .job-copy { overflow-wrap: anywhere; }

@@ -25,7 +25,7 @@ menuButton?.addEventListener('click', () => {
 navigation?.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
 document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
 document.addEventListener('click', event => { if (!event.target.closest('.nav-inner')) closeMenu(); });
-window.matchMedia('(min-width: 961px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
+window.matchMedia('(min-width: 1081px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
 
 const year = document.querySelector('#year');
 if (year) year.textContent = new Date().getFullYear();
