@@ -66,6 +66,37 @@
   flex-shrink: 0;
 }
 .brand-footer .brand-logo { width: 210px; }
+/* Keep the legal company description beneath the wordmark, beside its symbol. */
+.header .header-brand {
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  gap:0;
+  width:240px;
+  max-width:calc(100% - 68px);
+  min-width:0;
+  flex-shrink:1;
+}
+.header-brand .brand-logo {
+  width:100%;
+  height:auto;
+  aspect-ratio:40 / 9;
+  object-fit:cover;
+  object-position:center;
+}
+.brand-descriptor {
+  display:block;
+  padding-left:27.5%;
+  margin-top:-8px;
+  font-size:.75rem;
+  font-weight:400;
+  line-height:1.35;
+  letter-spacing:0;
+  color:var(--ink);
+}
+@media (max-width:640px) {
+  .brand-descriptor { font-size:.6875rem; line-height:1.4; }
+}
 @media (max-width: 960px) {
   .brand-logo { width: 205px; }
 }
