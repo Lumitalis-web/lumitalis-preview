@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lumitalis-web.github.io/lumitalis-preview/sitemap.xml
+Sitemap: https://lumitalis-pflegedienst.de/sitemap.xml

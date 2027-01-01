@@ -2,7 +2,7 @@
 
 Static website for Lumitalis Ambulanter und Intensivpflegedienst GmbH.
 
-Current address: https://lumitalis-web.github.io/lumitalis-preview/
+Current address: https://lumitalis-pflegedienst.de/
 
 One website is maintained and deployed from this repository's `main` branch.
 There is no separate design-preview layout or banner. Page titles, descriptions,
